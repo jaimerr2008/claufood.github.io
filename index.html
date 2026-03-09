@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Doña Claudia | Sabor Real</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d62828;
+            --secondary: #f77f00;
+            --accent: #fcbf49;
+            --dark: #003049;
+            --light: #eae2b7;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #fdfdfd;
+            color: var(--dark);
+            padding-bottom: 80px;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 1rem;
+        }
+
+        .category-header {
+            background: var(--dark);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin-top: 2.5rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        .card-body {
+            padding: 1.2rem;
+            flex-grow: 1;
+        }
+
+        .price-tag {
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 1.2rem;
+        }
+
+        .item-name {
+            font-size: 1.1rem;
+            margin: 5px 0;
+            text-transform: capitalize;
+        }
+
+        .description {
+            font-size: 0.85rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .badge {
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 5px;
+            background: var(--light);
+            color: var(--dark);
+            font-weight: bold;
+        }
+
+        /* Botón Flotante de WhatsApp */
+        .btn-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .pizza-promo {
+            background: var(--accent);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+            border: 2px dashed var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 style="margin:0; font-size: 2.5rem;">MENÚ DOÑA CLAUDIA</h1>
+    <p style="letter-spacing: 2px;">Sabor casero con toque gourmet</p>
+</header>
+
+<div class="container">
+
+    <div class="category-header">
+        <i class="fas fa-hotdog fa-lg"></i>
+        <h2>Perros Calientes</h2>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1612392062631-94dd858cba88?auto=format&fit=crop&w=500&q=80" alt="Perro" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$6.500</span>
+                <h3 class="item-name">Perro Sencillo</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?auto=format&fit=crop&w=500&q=80" alt="Perro Suizo" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$15.900</span>
+                <h3 class="item-name">Perro Suizo</h3>
+                <p class="description">Opción con papas francesas por $16.900</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1599599810694-b5b37304c041?auto=format&fit=crop&w=500&q=80" alt="Perro Doña Claudia" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$13.900</span>
+                <h3 class="item-name">Perro Doña Claudia</h3>
+                <p class="description">Variedad de carnes: cerdo, pechuga, chorizo y res. <span class="badge">Especial</span></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="category-header">
+        <i class="fas fa-hamburger fa-lg"></i>
+        <h2>Hamburguesas</h2>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Hamburguesa" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$14.900</span>
+                <h3 class="item-name">Sencilla de Res</h3>
+                <p class="description">Carne premium. Con papas francesas: $16.900</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1525164286253-04e68b9d942a?auto=format&fit=crop&w=500&q=80" alt="Hamburguesa Pollo" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$13.900</span>
+                <h3 class="item-name">Pechuga de Pollo</h3>
+                <p class="description">Filete jugoso. Con papas francesas: $15.900</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="category-header">
+        <i class="fas fa-utensils fa-lg"></i>
+        <h2>Salchipapas y Picadas</h2>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=500&q=80" alt="Salchipapa" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$12.900</span>
+                <h3 class="item-name">Salchipapa Tradicional</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1626078436894-347209930f9a?auto=format&fit=crop&w=500&q=80" alt="Picada" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$35.900</span>
+                <h3 class="item-name">Picada Mixta (2 Personas)</h3>
+                <p class="description">Cerdo, pechuga, chorizo, tocineta, queso costeño y papitas chongo.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="category-header">
+        <i class="fas fa-pizza-slice fa-lg"></i>
+        <h2>Pizzas Artesanales</h2>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Pizza" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$23.900</span>
+                <h3 class="item-name">Hawaiana / Jamón y Queso</h3>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Pizza Cuatro Carnes" class="card-img">
+            <div class="card-body">
+                <span class="price-tag">$31.900</span>
+                <h3 class="item-name">Especial Doña Clau</h3>
+                <p class="description">4 Carnes: Cerdo, pechuga, chorizo y res. <span class="badge">Top Ventas</span></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="pizza-promo">
+        <h3>🍕 ¡Dato Curioso!</h3>
+        <p>Nuestras pizzas son cuadradas (27x27 cm) y vienen en 8 porciones generosas.</p>
+    </div>
+
+</div>
+
+<a href="https://wa.me/573000000000?text=Hola,%20quisiera%20hacer%20un%20pedido" class="btn-whatsapp" target="_blank">
+    <i class="fab fa-whatsapp fa-lg"></i> Pedir por WhatsApp
+</a>
+
+</body>
+</html>
